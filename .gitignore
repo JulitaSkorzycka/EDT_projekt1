@@ -1,0 +1,15 @@
+# Środowisko i cache Pythona
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Pliki systemowe, dokumenty Worda i pliki tymczasowe
+.DS_Store
+*.docx
+~$*.docx
+
+# Duże pliki danych (odtwarzalne przez `python -m src.data_prep`)
+data/raw/
+data/*.parquet
+

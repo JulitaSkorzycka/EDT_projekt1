@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-24T19:31:15",
+  "n_downloaded": 5000,
+  "n_english": 4280,
+  "n_eval_binary": 3945,
+  "n_neutral_3star": 335,
+  "share_positive_true": 0.5285171102661597,
+  "share_positive_pred": 0.4874524714828897,
+  "accuracy": 0.870722433460076,
+  "balanced_accuracy": 0.8726502668832676,
+  "f1_pos": 0.8727544910179641,
+  "f1_macro": 0.8706894557099094,
+  "roc_auc": 0.9368025579536371,
+  "confusion_matrix": [
+    [
+      1686,
+      174
+    ],
+    [
+      336,
+      1749
+    ]
+  ],
+  "report": {
+    "negatywny": {
+      "precision": 0.8338278931750742,
+      "recall": 0.9064516129032258,
+      "f1-score": 0.8686244204018547,
+      "support": 1860.0
+    },
+    "pozytywny": {
+      "precision": 0.9095163806552262,
+      "recall": 0.8388489208633093,
+      "f1-score": 0.8727544910179641,
+      "support": 2085.0
+    },
+    "accuracy": 0.870722433460076,
+    "macro avg": {
+      "precision": 0.8716721369151502,
+      "recall": 0.8726502668832676,
+      "f1-score": 0.8706894557099094,
+      "support": 3945.0
+    },
+    "weighted avg": {
+      "precision": 0.8738305538585005,
+      "recall": 0.870722433460076,
+      "f1-score": 0.8708072333890761,
+      "support": 3945.0
+    }
+  },
+  "per_app": {
+    "Amazon Shopping": {
+      "n": 400,
+      "accuracy": 0.915,
+      "f1_macro": 0.8632946001367054,
+      "true_pos_share": 0.1975,
+      "pred_pos_share": 0.1875,
+      "avg_stars": 2.0326797385620914
+    },
+    "Candy Crush Saga": {
+      "n": 405,
+      "accuracy": 0.8790123456790123,
+      "f1_macro": 0.8790093951384274,
+      "true_pos_share": 0.49135802469135803,
+      "pred_pos_share": 0.5037037037037037,
+      "avg_stars": 3.0114155251141552
+    },
+    "Duolingo": {
+      "n": 414,
+      "accuracy": 0.9033816425120773,
+      "f1_macro": 0.8450598802395209,
+      "true_pos_share": 0.8260869565217391,
+      "pred_pos_share": 0.7874396135265701,
+      "avg_stars": 4.1181619256017505
+    },
+    "Facebook": {
+      "n": 359,
+      "accuracy": 0.8774373259052924,
+      "f1_macro": 0.8769321864871603,
+      "true_pos_share": 0.4818941504178273,
+      "pred_pos_share": 0.45403899721448465,
+      "avg_stars": 2.9819121447028425
+    },
+    "Instagram": {
+      "n": 375,
+      "accuracy": 0.8426666666666667,
+      "f1_macro": 0.8196365829997798,
+      "true_pos_share": 0.31466666666666665,
+      "pred_pos_share": 0.328,
+      "avg_stars": 2.329113924050633
+    },
+    "Netflix": {
+      "n": 378,
+      "accuracy": 0.8677248677248677,
+      "f1_macro": 0.8534429280397022,
+      "true_pos_share": 0.6931216931216931,
+      "pred_pos_share": 0.6190476190476191,
+      "avg_stars": 3.7017114914425426
+    },
+    "Spotify": {
+      "n": 389,
+      "accuracy": 0.8354755784061697,
+      "f1_macro": 0.770484549008039,
+      "true_pos_share": 0.8071979434447301,
+      "pred_pos_share": 0.7249357326478149,
+      "avg_stars": 4.063981042654029
+    },
+    "TikTok": {
+      "n": 378,
+      "accuracy": 0.6798941798941799,
+      "f1_macro": 0.6790833760165026,
+      "true_pos_share": 0.58994708994709,
+      "pred_pos_share": 0.35978835978835977,
+      "avg_stars": 3.2070588235294117
+    },
+    "Tinder": {
+      "n": 429,
+      "accuracy": 0.9277389277389277,
+      "f1_macro": 0.8443560184914272,
+      "true_pos_share": 0.1282051282051282,
+      "pred_pos_share": 0.13986013986013987,
+      "avg_stars": 1.6526548672566372
+    },
+    "Uber": {
+      "n": 418,
+      "accuracy": 0.9569377990430622,
+      "f1_macro": 0.9400191326530613,
+      "true_pos_share": 0.7655502392344498,
+      "pred_pos_share": 0.7655502392344498,
+      "avg_stars": 4.041284403669724
+    }
+  },
+  "mean_p_pos_by_stars": {
+    "1": 0.146,
+    "2": 0.218,
+    "3": 0.313,
+    "4": 0.563,
+    "5": 0.856
+  },
+  "examples_wrong": [
+    {
+      "app": "Spotify",
+      "rating": 2,
+      "p_pos": 0.9996098833334344,
+      "text": "Best. I feel amazing"
+    },
+    {
+      "app": "Netflix",
+      "rating": 1,
+      "p_pos": 0.9994664404298212,
+      "text": "Great job!!. I absolutely love Netflix so much! Out of all the show and movie apps I have this is by far my favorite. I love all the shows and movies on Netflix, just not the horror movies LOL! Great job guys! I hope to see more!"
+    },
+    {
+      "app": "Tinder",
+      "rating": 5,
+      "p_pos": 0.0010108845598543394,
+      "text": "Annoying garbage.. Group hangouts is the worst feature I’ve seen added yet. Theres an option to turn it off in the settings and it doesn’t even work. YOU CAN’T TURN IT OFF"
+    },
+    {
+      "app": "Instagram",
+      "rating": 4,
+      "p_pos": 0.0011018263267689344,
+      "text": "Abusive app using BAD AI. Instagram deleted some of my content abusively when other people post the exact same photos. This is highly unfair what is going on. + they have glinches they never fix after messaging them multiple times. I don’t even wanna post anymore I’m so mad this is very bad manageme"
+    },
+    {
+      "app": "Tinder",
+      "rating": 5,
+      "p_pos": 0.0011629832804598847,
+      "text": "ABSOLUTE MONEY GRAB. This app has gotten WORSE and WORSE. Basically to use anything on the app it’s requesting money. And it varies per user.. how is that even legal? They want 18.99$ for a week, 40$ for a month or get ready 140$ for 6 months…ARE YOU KIDDING ME. What losers pay for that? This app is"
+    },
+    {
+      "app": "Instagram",
+      "rating": 4,
+      "p_pos": 0.0016000183573652267,
+      "text": "The hashtags don’t work like it used to be. The hashtags don’t work ,when i search for something in hashtags it starts showing random posts after scrolling for less than a minute in the hashtag, it’s so annoying because i can’t even find my own posts in that hashtag or even finding new people to fol"
+    },
+    {
+      "app": "Facebook",
+      "rating": 4,
+      "p_pos": 0.0016760499386805495,
+      "text": "The non working. When I logged in it said session expired. I tried everything to fix it and it didn’t work"
+    },
+    {
+      "app": "Candy Crush Saga",
+      "rating": 5,
+      "p_pos": 0.001760577208914915,
+      "text": "RACIST. Instead of banning regular bad words, it is banning every single name I try to use. Even my real name. HUH?? I tried to make my name ‘blackcat’ and it tagged the word ‘black’??\n\nDo not get this app. It’s trash. Not to mention run by ai now"
+    }
+  ]
+}

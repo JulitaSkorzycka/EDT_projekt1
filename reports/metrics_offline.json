@@ -1,0 +1,221 @@
+{
+  "eda": {
+    "n_train": 200000,
+    "mean_len_words": 79.30393,
+    "median_len_words": 71.0,
+    "top_words_0": [
+      "not",
+      "book",
+      "like",
+      "just",
+      "movie",
+      "good",
+      "did",
+      "time",
+      "read",
+      "does",
+      "really",
+      "buy",
+      "money",
+      "bad",
+      "great",
+      "better",
+      "product",
+      "work",
+      "bought",
+      "way"
+    ],
+    "top_words_1": [
+      "not",
+      "book",
+      "great",
+      "good",
+      "like",
+      "read",
+      "movie",
+      "just",
+      "love",
+      "best",
+      "time",
+      "really",
+      "album",
+      "story",
+      "did",
+      "does",
+      "music",
+      "little",
+      "think",
+      "better"
+    ]
+  },
+  "n_test": 50000,
+  "vocabulary_size": 300000,
+  "lr_c_search": {
+    "0.25": 0.9061740154914396,
+    "0.5": 0.9143000250438267,
+    "1": 0.9197398048536403,
+    "2": 0.9238423842384238,
+    "4": 0.924964393693311,
+    "8": 0.9251680283836794
+  },
+  "lr_best_c": 8,
+  "chosen_model": "Regresja logistyczna",
+  "confusion_matrix": [
+    [
+      23228,
+      1772
+    ],
+    [
+      1831,
+      23169
+    ]
+  ],
+  "models": {
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.88916,
+      "f1": 0.8869071912496939,
+      "f1_macro": 0.8891160005193485,
+      "roc_auc": 0.9566796368,
+      "train_time_s": 0.05725431442260742,
+      "report": {
+        "negatywny": {
+          "precision": 0.8742498845976304,
+          "recall": 0.90908,
+          "f1-score": 0.8913248097890031,
+          "support": 25000.0
+        },
+        "pozytywny": {
+          "precision": 0.9053074487585402,
+          "recall": 0.86924,
+          "f1-score": 0.8869071912496939,
+          "support": 25000.0
+        },
+        "accuracy": 0.88916,
+        "macro avg": {
+          "precision": 0.8897786666780854,
+          "recall": 0.88916,
+          "f1-score": 0.8891160005193485,
+          "support": 50000.0
+        },
+        "weighted avg": {
+          "precision": 0.8897786666780853,
+          "recall": 0.88916,
+          "f1-score": 0.8891160005193485,
+          "support": 50000.0
+        }
+      }
+    },
+    "Regresja logistyczna": {
+      "accuracy": 0.92794,
+      "f1": 0.9278548687451192,
+      "f1_macro": 0.9279398996635163,
+      "roc_auc": 0.9779001584,
+      "train_time_s": 6.8609209060668945,
+      "report": {
+        "negatywny": {
+          "precision": 0.9269324394429147,
+          "recall": 0.92912,
+          "f1-score": 0.9280249305819134,
+          "support": 25000.0
+        },
+        "pozytywny": {
+          "precision": 0.9289523274928833,
+          "recall": 0.92676,
+          "f1-score": 0.9278548687451192,
+          "support": 25000.0
+        },
+        "accuracy": 0.92794,
+        "macro avg": {
+          "precision": 0.927942383467899,
+          "recall": 0.92794,
+          "f1-score": 0.9279398996635163,
+          "support": 50000.0
+        },
+        "weighted avg": {
+          "precision": 0.927942383467899,
+          "recall": 0.92794,
+          "f1-score": 0.9279398996635163,
+          "support": 50000.0
+        }
+      }
+    },
+    "Liniowy SVM": {
+      "accuracy": 0.92844,
+      "f1": 0.928339675545764,
+      "f1_macro": 0.9284398597421251,
+      "roc_auc": 0.9781443167999999,
+      "train_time_s": 1.4246959686279297,
+      "report": {
+        "negatywny": {
+          "precision": 0.9272437175907459,
+          "recall": 0.92984,
+          "f1-score": 0.9285400439384861,
+          "support": 25000.0
+        },
+        "pozytywny": {
+          "precision": 0.9296430004011231,
+          "recall": 0.92704,
+          "f1-score": 0.928339675545764,
+          "support": 25000.0
+        },
+        "accuracy": 0.92844,
+        "macro avg": {
+          "precision": 0.9284433589959344,
+          "recall": 0.9284399999999999,
+          "f1-score": 0.9284398597421251,
+          "support": 50000.0
+        },
+        "weighted avg": {
+          "precision": 0.9284433589959346,
+          "recall": 0.92844,
+          "f1-score": 0.928439859742125,
+          "support": 50000.0
+        }
+      }
+    }
+  },
+  "top_features_pos": [
+    "great",
+    "excellent",
+    "perfect",
+    "good",
+    "best",
+    "not disappointed",
+    "not bad",
+    "awesome",
+    "amazing",
+    "fun",
+    "wonderful",
+    "my only",
+    "four stars",
+    "be disappointed",
+    "is must",
+    "better than",
+    "love",
+    "well worth",
+    "enjoyed",
+    "fantastic"
+  ],
+  "top_features_neg": [
+    "not",
+    "not worth",
+    "disappointing",
+    "worst",
+    "disappointed",
+    "not recommend",
+    "boring",
+    "disappointment",
+    "poor",
+    "not very",
+    "awful",
+    "not good",
+    "terrible",
+    "horrible",
+    "waste",
+    "not buy",
+    "two stars",
+    "poorly",
+    "at best",
+    "bad"
+  ]
+}
